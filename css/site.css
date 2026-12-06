@@ -79,16 +79,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* sections: positioned but NO z-index, so the canvas can sit between colour and text */
 /* every wall is the café's own plaster: a light/shadow map from a photo of its wall, multiplied into the section colour */
-:root { --cave: url("../assets/img/cave.webp"); --cave-s: 1000px; }
+:root { --cave: url("../assets/img/cave-a.webp?v=7"); --cave-s: 1000px; }
 @media (max-width: 760px) { :root { --cave-s: 640px; } }
 .sec { position: relative; color: var(--fg);
   /* side walls curve away (darker edges) + the plaster relief */
   background-color: var(--bg);
   background-image: linear-gradient(90deg, rgba(110, 76, 44, .13), rgba(110, 76, 44, 0) 13%, rgba(110, 76, 44, 0) 87%, rgba(110, 76, 44, .13)), var(--cave);
   background-size: 100% 100%, var(--cave-s) auto; background-repeat: no-repeat, repeat;
-  background-blend-mode: multiply;
+ 
   /* the overhang of the wall above casts a soft shadow */
-  box-shadow: inset 0 70px 60px -62px rgba(74, 48, 26, .28); }
+  box-shadow: inset 0 90px 70px -58px rgba(62, 38, 20, .36); }
 .sec > .in, .in { position: relative; z-index: 3; }
 .in { width: min(100% - 2 * var(--pad), var(--max)); margin-inline: auto; }
 .label { color: var(--mu); margin: 0 0 18px; display: flex; gap: 12px; align-items: center; }
@@ -103,7 +103,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .drip::after, .zig::after {
   content: ''; position: absolute; inset-inline: 0; bottom: -58px; height: 60px; z-index: 1;
   background-color: var(--bg); background-image: var(--cave); background-size: var(--cave-s) auto;
-  background-blend-mode: multiply; pointer-events: none;
+  pointer-events: none;
   -webkit-mask: var(--m) top / 100% 100% no-repeat; mask: var(--m) top / 100% 100% no-repeat;
 }
 .drip { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V33 Q1440 33 1412 28 Q1385 18 1357 16 Q1329 19 1302 23 Q1274 25 1246 37 Q1218 47 1191 30 Q1163 16 1135 34 Q1108 51 1080 37 Q1052 29 1025 29 Q997 36 969 41 Q942 50 914 45 Q886 38 858 30 Q831 22 803 19 Q775 19 748 33 Q720 45 692 37 Q665 30 637 22 Q609 17 582 19 Q554 17 526 25 Q498 30 471 21 Q443 15 415 25 Q388 33 360 25 Q332 16 305 25 Q277 28 249 33 Q222 34 194 24 Q166 17 138 32 Q111 39 83 26 Q55 20 28 26 L0 33 Z'/%3E%3C/svg%3E"); }
@@ -132,7 +132,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .intro { position: fixed; inset: 0; z-index: 100; pointer-events: none; }
 .intro__panel {
   position: absolute; inset: 0; color: #2E1D12; pointer-events: auto;
-  background-color: #E7D2B6; background-image: var(--cave); background-size: var(--cave-s) auto; background-blend-mode: multiply;
+  background-color: #E7D2B6; background-image: var(--cave); background-size: var(--cave-s) auto;
   display: grid; grid-template-rows: auto 1fr auto; padding: 22px var(--pad) 28px; will-change: transform;
 }
 .intro__drip { position: absolute; top: 100%; inset-inline: 0; width: 100%; height: 110px; fill: #E7D2B6; margin-top: -1px; }
@@ -232,7 +232,7 @@ button.glass { cursor: pointer; }
 /* mobile sheet nav */
 .sheetnav {
   position: fixed; inset: 0; z-index: 58; color: #2E1D12;
-  background-color: #E7D2B6; background-image: var(--cave); background-size: var(--cave-s) auto; background-blend-mode: multiply;
+  background-color: #E7D2B6; background-image: var(--cave); background-size: var(--cave-s) auto;
   display: grid; align-content: center; padding: 100px var(--pad) 40px; gap: 30px;
   clip-path: circle(0 at calc(100% - 0px) 0); visibility: hidden; transition: clip-path .7s var(--ease), visibility 0s .7s;
 }
@@ -800,7 +800,7 @@ html.no-trans *, html.no-trans *::before, html.no-trans *::after { transition: n
 .hero__arch {
   position: absolute; z-index: 0; left: 50%; top: 47%; width: min(30vw, 410px); height: min(76vh, 660px);
   transform: translate(-50%, -54%); border-radius: 999px 999px 26px 26px / 520px 520px 26px 26px; pointer-events: none;
-  background-color: #CDB08A; background-image: var(--cave); background-size: var(--cave-s) auto; background-blend-mode: multiply;
+  background-color: #CDB08A; background-image: var(--cave); background-size: var(--cave-s) auto;
   box-shadow:
     inset 0 46px 60px -18px rgba(74, 48, 26, .42),
     inset 22px 0 40px -22px rgba(74, 48, 26, .32),
