@@ -14,7 +14,7 @@ function rng(seed) { return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2
 
 async function paintCupTexture() {
   // the real cup artwork, unwrapped straight from the brand mockup (front: Coffee Dose, back: جرعة قهوة)
-  const photo = await loadImg('assets/img/cup-wrap.webp?v=7');
+  const photo = await loadImg('assets/img/cup-wrap.webp?v=8');
   if (photo) {
     const t = new THREE.Texture(photo); t.needsUpdate = true;
     t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; t.offset.x = 0.5; t.anisotropy = 8;

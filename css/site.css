@@ -79,7 +79,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* sections: positioned but NO z-index, so the canvas can sit between colour and text */
 /* every wall is the café's own plaster: a light/shadow map from a photo of its wall, multiplied into the section colour */
-:root { --cave: url("../assets/img/cave-a.webp?v=7"); --cave-s: 1000px; }
+:root { --cave: url("../assets/img/cave-a.webp?v=8"); --cave-s: 1000px; }
 @media (max-width: 760px) { :root { --cave-s: 640px; } }
 .sec { position: relative; color: var(--fg);
   /* side walls curve away (darker edges) + the plaster relief */
@@ -841,4 +841,20 @@ html.no-trans *, html.no-trans *::before, html.no-trans *::after { transition: n
   /* touch targets ≥ 44px, comfortable form fields (16px stops iOS zoom) */
   input, select, textarea { font-size: 16px !important; }
   #cats button { min-height: 40px; }
+}
+
+/* phone hero: جرعة above the cup, قهوة fully below it (never over the dark sleeve) */
+@media (max-width: 760px) {
+  .hero__back span { top: calc(var(--nav-h) + 1.5svh); font-size: 27vw; }
+  .hero__slot { top: 39%; height: 31svh; width: 54vw; }
+  .hero__arch { top: 39.5%; height: 37svh; width: 58vw; }
+  .hero__front { bottom: calc(29svh + 4px); font-size: 26vw; line-height: 1;
+    text-shadow: 0 .02em 0 rgba(255, 248, 238, .45), 0 .06em .14em rgba(62, 38, 20, .18); }
+}
+@media (max-width: 760px) and (max-height: 700px) {
+  .hero__back span { font-size: 22vw; }
+  .hero__front { font-size: 21vw; bottom: calc(31svh + 4px); }
+  .hero__slot { top: 38%; height: 28svh; }
+  .hero__arch { top: 38.5%; height: 33svh; }
+  .hero__lede { font-size: 13.5px; }
 }

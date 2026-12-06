@@ -510,7 +510,7 @@ document.fonts && document.fonts.ready.then(() => measure());
    3D cup (loaded lazily, never blocks the page)
    --------------------------------------------------------- */
 let cup = null;
-const cupReady = import('./cup.js?v=7').then(async ({ createCup }) => {
+const cupReady = import('./cup.js?v=8').then(async ({ createCup }) => {
   try {
     cup = await createCup({ canvas: $('#stage3d'), mobile, reduced });
     cup.resize(innerWidth, innerHeight);
