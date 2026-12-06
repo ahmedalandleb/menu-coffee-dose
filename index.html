@@ -1,201 +1,370 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="is-intro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#221208">
-<title>Coffee Dose — المنيو</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<title>Coffee Dose — جرعة قهوة · سوهاج</title>
+<meta name="description" content="Coffee Dose — جرعة قهوة في سوهاج. المنيو كامل بالأسعار، جولة في المكان، واحجز قعدتك على واتساب.">
+<meta name="theme-color" content="#E7D2B6">
+<link rel="icon" href="assets/img/caravan.png">
 <script>
-  try {
-    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-  } catch (_) {}
-</script>
-<link rel="preload" as="image" href="/assets/images/coffee-dose-logo-transparent.png" fetchpriority="high">
-<link rel="stylesheet" href="./src/styles.css">
-</head>
-<body>
-<div class="wall-texture-secondary" aria-hidden="true"></div>
-<div class="page-scroll-progress" aria-hidden="true"><span id="pageProgressBar"></span></div>
-<div class="loader" id="loader"><div>
-  <svg class="steam" viewBox="0 0 60 40" fill="none" aria-hidden="true">
-<path class="st s1" d="M18 36c-4-6 4-9 0-15s4-9 0-15"/>
-<path class="st s2" d="M30 38c-4-6 4-9 0-15s4-9 0-15"/>
-<path class="st s3" d="M42 36c-4-6 4-9 0-15s4-9 0-15"/>
-</svg>
-  <div class="loader-brand-lockup"><img class="dose-logo dose-logo-loader" src="/assets/images/coffee-dose-logo-transparent.png" alt="Coffee Dose — جرعة قهوة" width="320" height="230"><small>جرعة قهوة • جرعة سعادة</small></div>
-  <div class="bar"><i></i></div>
-</div></div>
-
-<header class="hero"><div class="hero-bg"></div>
-  <svg viewBox="0 0 40 40" class="bean b1" aria-hidden="true"><ellipse cx="20" cy="20" rx="13" ry="18" fill="#3a2213" stroke="#c98a43" stroke-width="1.6"/><path d="M20 4 C 12 14, 28 26, 20 36" stroke="#c98a43" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-  <svg viewBox="0 0 40 40" class="bean b2" aria-hidden="true"><ellipse cx="20" cy="20" rx="13" ry="18" fill="#3a2213" stroke="#c98a43" stroke-width="1.6"/><path d="M20 4 C 12 14, 28 26, 20 36" stroke="#c98a43" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-  <svg viewBox="0 0 40 40" class="bean b3" aria-hidden="true"><ellipse cx="20" cy="20" rx="13" ry="18" fill="#3a2213" stroke="#c98a43" stroke-width="1.6"/><path d="M20 4 C 12 14, 28 26, 20 36" stroke="#c98a43" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-  <svg viewBox="0 0 40 40" class="bean b4" aria-hidden="true"><ellipse cx="20" cy="20" rx="13" ry="18" fill="#3a2213" stroke="#c98a43" stroke-width="1.6"/><path d="M20 4 C 12 14, 28 26, 20 36" stroke="#c98a43" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-  <div class="hero-inner">
-    <div class="hero-logo"><img class="dose-logo dose-logo-hero" src="/assets/images/coffee-dose-logo-transparent.png" alt="شعار Coffee Dose" width="520" height="320"></div>
-    <div class="kicker"><span class="kicker-line"></span> COFFEE · MOOD · MOMENTS <span class="kicker-line"></span></div>
-    <h1 id="h1" dir="rtl">جرعتك من المزاج</h1>
-    <p>مش مجرد قهوة… دي لحظة تفصل فيها عن الدنيا.<br>اختار مشروبك المفضل، واستمتع بأجواء Coffee Dose في سوهاج.</p>
-    <div class="hero-actions">
-      <a class="cta" href="#menu-section">اكتشف المنيو <span aria-hidden="true">←</span></a>
-      <a class="cta cta-secondary" href="#gallery">خد جولة في المكان <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="hero-trustline"><span><i aria-hidden="true"></i> أصناف وأسعار واضحة</span><span><i aria-hidden="true"></i> أجواء معمولة للمزاج</span><span><i aria-hidden="true"></i> سوهاج</span></div>
-  </div>
-  <div class="scroll">اسحب لتحت<i></i></div>
-</header>
-
-
-<div class="site-nav-wrap"><nav class="site-nav" aria-label="التنقل الرئيسي"><a href="#menu-section">المنيو</a><a href="#about">عن المكان</a><a href="#gallery">جولة في المكان</a><a href="#services">خدماتنا</a><a href="#offers">العروض</a><a href="#reviews">آراء العملاء</a><a href="#contact">العنوان والتواصل</a><a class="nav-book" href="#booking">احجز الآن</a></nav></div>
-
-<div class="site-content" id="site-content">
-<section class="menu-experience" id="menu-section">
-<nav class="nav" id="menu"><div class="prog"><i id="prog"></i></div><div class="nav-inner" id="nav"></div></nav>
-
-<main class="wrap">
-  <div class="tools">
-    <div class="search"><b>⌕</b><input id="search" type="search" placeholder="ابحث عن صنف… (مثال: ماتشا)" autocomplete="off"></div>
-    <div class="hint">اضغط على أي صنف لفتح التفاصيل. الأسعار ذات الحجمين بتظهر <b>L</b> و <b>M</b> جنب بعض.</div>
-  </div>
-  <div id="sections"></div>
-  <div class="empty" id="empty">مش لاقي الصنف ده 😅<br>جرّب كلمة تانية.</div>
-</main>
-</section>
-
-
-
-<section class="story-section wrap" id="about">
-  <div class="story-copy">
-    <span class="eyebrow">YOUR COFFEE, YOUR DOSE</span>
-    <h2>جرعة قهوة… بطعم مختلف</h2>
-    <p>في سوهاج، خلف مدرسة الباحثة البادية، بنقدملك مساحة تهدى فيها شوية وتستمتع بقهوتك على مهلها.</p>
-    <p>من أول فنجان قهوة لحد قعدة مع أصحابك، Coffee Dose معمول للحظات الصغيرة اللي تستاهل تتعاش.</p>
-    <a class="section-cta" href="#menu-section">اكتشف المنيو <span>←</span></a>
-  </div>
-  <div class="story-art story-poster-frame" aria-label="ملصق جرعة قهوة المستوحى من تصميم المكان">
-  <img class="story-poster" src="/assets/images/coffee-dose-3f4b964a3919.png" alt="جرعة قهوة — رسم وتصميم مستوحى من أجواء Coffee Dose" loading="lazy" />
-  <span class="poster-edge" aria-hidden="true"></span>
-</div>
-</section>
-
-<section class="gallery-section wrap" id="gallery">
-  <div class="section-intro"><span class="eyebrow">A MOMENT AT DOSE</span><h2>جولة في المكان</h2><p>اتفرج على تفاصيل Coffee Dose وأجواء المكان من الصور.</p></div>
-  <div class="tour-experience" aria-label="معرض صور Coffee Dose">
-    <div class="tour-stage">
-      <img id="tourMainImage" src="/assets/images/coffee-dose-b5de19b0fc6c.jpg" alt="المدخل من Coffee Dose">
-      <div class="tour-shade"></div>
-      <div class="tour-caption"><span id="tourCount">01 / 17</span><strong id="tourTitle">المدخل</strong><small>COFFEE DOSE • SOHAG</small></div>
-      <button class="tour-arrow tour-prev" type="button" aria-label="الصورة السابقة">‹</button>
-      <button class="tour-arrow tour-next" type="button" aria-label="الصورة التالية">›</button>
-    </div>
-    <div class="tour-controls"><span>اسحب الصور أو اختار لقطة</span><div class="tour-progress"><i id="tourProgress"></i></div><span id="tourTotal">17 صورة</span></div>
-    <div class="tour-thumbs" id="tourThumbs"><button class="tour-thumb is-active" type="button" data-index="0" aria-label="عرض صورة 1: المدخل"><img src="/assets/images/coffee-dose-b5de19b0fc6c.jpg" alt="المدخل" loading="lazy"></button><button class="tour-thumb" type="button" data-index="1" aria-label="عرض صورة 2: واجهة Coffee Dose"><img src="/assets/images/coffee-dose-1190bc84a491.jpg" alt="واجهة Coffee Dose" loading="lazy"></button><button class="tour-thumb" type="button" data-index="2" aria-label="عرض صورة 3: ركن القعدة"><img src="/assets/images/coffee-dose-3707cfc043fb.jpg" alt="ركن القعدة" loading="lazy"></button><button class="tour-thumb" type="button" data-index="3" aria-label="عرض صورة 4: تفاصيل المكان"><img src="/assets/images/coffee-dose-afc4f552e90a.jpg" alt="تفاصيل المكان" loading="lazy"></button><button class="tour-thumb" type="button" data-index="4" aria-label="عرض صورة 5: جلسات مريحة"><img src="/assets/images/coffee-dose-f43c1ad81c8d.jpg" alt="جلسات مريحة" loading="lazy"></button><button class="tour-thumb" type="button" data-index="5" aria-label="عرض صورة 6: الممر الداخلي"><img src="/assets/images/coffee-dose-422d0ae587a5.jpg" alt="الممر الداخلي" loading="lazy"></button><button class="tour-thumb" type="button" data-index="6" aria-label="عرض صورة 7: أجواء المساء"><img src="/assets/images/coffee-dose-14125b43156f.jpg" alt="أجواء المساء" loading="lazy"></button><button class="tour-thumb" type="button" data-index="7" aria-label="عرض صورة 8: واجهة المكان"><img src="/assets/images/coffee-dose-c649b7a4229a.jpg" alt="واجهة المكان" loading="lazy"></button><button class="tour-thumb" type="button" data-index="8" aria-label="عرض صورة 9: تفاصيل الديكور"><img src="/assets/images/coffee-dose-6d2df88b63e5.jpg" alt="تفاصيل الديكور" loading="lazy"></button><button class="tour-thumb" type="button" data-index="9" aria-label="عرض صورة 10: جلسات المكان"><img src="/assets/images/coffee-dose-df2c35359f48.jpg" alt="جلسات المكان" loading="lazy"></button><button class="tour-thumb" type="button" data-index="10" aria-label="عرض صورة 11: ركن القهوة"><img src="/assets/images/coffee-dose-3618dd975cc5.jpg" alt="ركن القهوة" loading="lazy"></button><button class="tour-thumb" type="button" data-index="11" aria-label="عرض صورة 12: تصميم المكان"><img src="/assets/images/coffee-dose-2df97c2b5590.jpg" alt="تصميم المكان" loading="lazy"></button><button class="tour-thumb" type="button" data-index="12" aria-label="عرض صورة 13: Your Coffee, Your Dose"><img src="/assets/images/coffee-dose-3ba8eab9db4a.jpg" alt="Your Coffee, Your Dose" loading="lazy"></button><button class="tour-thumb" type="button" data-index="13" aria-label="عرض صورة 14: القعدة الداخلية"><img src="/assets/images/coffee-dose-a053e87bf474.jpg" alt="القعدة الداخلية" loading="lazy"></button><button class="tour-thumb" type="button" data-index="14" aria-label="عرض صورة 15: مشروب Coffee Dose"><img src="/assets/images/coffee-dose-44b863a1bf54.jpg" alt="مشروب Coffee Dose" loading="lazy"></button><button class="tour-thumb" type="button" data-index="15" aria-label="عرض صورة 16: جلسات الأصدقاء"><img src="/assets/images/coffee-dose-1e3c9f6d591a.jpg" alt="جلسات الأصدقاء" loading="lazy"></button><button class="tour-thumb" type="button" data-index="16" aria-label="عرض صورة 17: تفاصيل المكان"><img src="/assets/images/coffee-dose-f32d7fc40e92.jpg" alt="تفاصيل المكان" loading="lazy"></button></div>
-  </div>
-</section>
-
-
-
-
-<section class="services-section" id="services">
-  <div class="wrap">
-    <div class="section-intro"><span class="eyebrow">MORE THAN COFFEE</span><h2>خدماتنا</h2><p>قولنا مناسبتك إيه، ونتكلم سوا عن التفاصيل.</p></div>
-    <div class="services-grid">
-      <article class="service-card"><span>☕</span><div><h3>المشروبات</h3><p>قهوة ومشروبات ساخنة وباردة تناسب مزاجك.</p></div></article>
-      <article class="service-card"><span>🎉</span><div><h3>الحفلات والمناسبات</h3><p>تواصل معانا للاستفسار عن تجهيز المكان للمناسبات.</p></div></article>
-      <article class="service-card"><span>🎂</span><div><h3>أعياد الميلاد</h3><p>خطط لعيد ميلادك مع أصحابك، ونسق التفاصيل معانا مسبقًا.</p></div></article>
-      <article class="service-card"><span>🤝</span><div><h3>الاجتماعات</h3><p>استفسر عن أنسب ترتيب لقعدتك أو اجتماعك.</p></div></article>
-    </div>
-  </div>
-</section>
-
-<section class="engagement-section offers-section" id="offers">
-  <div class="wrap">
-    <div class="section-intro"><span class="eyebrow">A LITTLE EXTRA DOSE</span><h2>العروض والاختيارات المميزة</h2><p>اختار العرض اللي يناسب قعدتك — اسألنا عن العروض المتاحة حاليًا.</p></div>
-    <div class="offer-grid">
-      <article class="offer-card"><span class="offer-tag">للقعدة الحلوة</span><h3>اختار مشروبك المفضل</h3><p>تصفح المنيو واختار مشروبك، وكلمنا لمعرفة الاختيارات المتاحة والعروض الحالية.</p><a href="#menu-section">استكشف المنيو ←</a></article>
-      <article class="offer-card"><span class="offer-tag">لمة أصحاب</span><h3>قعدة تجمعكم</h3><p>بتخطط لقعدة مع أصحابك؟ ابعتلنا عدد الأشخاص والميعاد عشان ننسق معاك.</p><a href="#booking">جهّز الحجز ←</a></article>
-      <article class="offer-card"><span class="offer-tag">مناسباتكم</span><h3>خلي مناسبتك على دوز</h3><p>لأعياد الميلاد والتجمعات، تواصل معانا لمعرفة التفاصيل المتاحة.</p><a href="https://wa.me/201041614422" target="_blank" rel="noopener">اسألنا على واتساب ←</a></article>
-    </div>
-    <p class="review-note" style="color:#d2b99c">العروض والأسعار الخاصة بتتأكد من المكان مباشرة، ومفيش خصومات أو أسعار غير مؤكدة معروضة على الموقع.</p>
-  </div>
-</section>
-
-<section class="engagement-section wrap" id="reviews">
-  <div class="section-intro"><span class="eyebrow">YOUR VOICE MATTERS</span><h2>رأيك يهمنا</h2><p>تجربتك مع Coffee Dose بتفرق معانا — شاركنا رأيك بعد زيارتك.</p></div>
-  <div class="review-grid">
-    <article class="review-card"><div class="review-stars" aria-label="خمس نجوم">★★★★★</div><h3>جرّبت المكان؟</h3><p>قولنا إيه أكتر حاجة عجبتك في زيارتك، وساعد غيرك يختار تجربته الجاية.</p><a class="review-link" href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener">افتح المكان وقيّمه ←</a></article>
-    <article class="review-card"><div class="review-stars" aria-label="شارك اقتراحك">♡ ♡ ♡</div><h3>عندك اقتراح؟</h3><p>في مشروب نفسك تشوفه في المنيو أو فكرة تحب نقربها؟ ابعتهالنا مباشرة.</p><a class="review-link" href="https://wa.me/201041614422?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%84%D9%80%20Coffee%20Dose" target="_blank" rel="noopener">ابعت اقتراحك ←</a></article>
-    <article class="review-card"><div class="review-stars" aria-label="شارك تجربتك">✦ ✦ ✦</div><h3>شارك لحظتك</h3><p>صوّرت مشروبك أو قعدتك؟ شاركنا الصور والفيديوهات على صفحاتنا الاجتماعية.</p><a class="review-link" href="https://wa.me/201041614422?text=%D8%A8%D8%AD%D8%A8%20%D8%A3%D8%B4%D8%A7%D8%B1%D9%83%20%D8%B5%D9%88%D8%B1%D8%AA%D9%8A%20%D9%85%D8%B9%D8%A7%D9%83%D9%85" target="_blank" rel="noopener">تواصل معانا ←</a></article>
-  </div>
-  <p class="review-note">ملحوظة: لم نضف تقييمات منسوبة لعملاء؛ الروابط تتيح لك الوصول للمكان ومشاركة تقييم حقيقي.</p>
-</section>
-
-
-
-<section class="visit-section" id="contact">
-  <div class="wrap visit-grid">
-    <div><span class="eyebrow">COME SAY HELLO</span><h2>تعالى زورنا</h2><p>مستنيينك في Coffee Dose — جرعة قهوة لكل لحظة.</p></div>
-    <div class="visit-card"><span class="visit-icon">⌖</span><div><h3><a href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener">العنوان ↗</a></h3><p>سوهاج، خلف مدرسة الباحثة البادية<br>أمام عم سمير بتاع الفطير</p></div></div>
-    <div class="visit-card"><span class="visit-icon">☎</span><div><h3>اتصل بنا</h3><p dir="ltr">01041614422</p><a href="tel:01041614422">اتصل دلوقتي</a></div></div>
-    <div class="visit-card"><span class="visit-icon">◉</span><div><h3>واتساب</h3><p>للاستفسار عن الحجز والمناسبات</p><a href="https://wa.me/201041614422" target="_blank" rel="noopener">كلمنا على واتساب</a></div></div>
-  </div>
-</section>
-
-<section class="booking-section wrap" id="booking">
-  <div class="booking-heading"><span class="eyebrow">MAKE IT YOUR MOMENT</span><h2>جهّز طلب الحجز</h2><p>املأ البيانات، وهيتفتح واتساب برسالة جاهزة تبعتها لنا.</p></div>
-  <form class="booking-form" id="bookingForm">
-    <label>الاسم<input name="name" autocomplete="name" placeholder="اسمك" required></label>
-    <label>رقم الموبايل<input name="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required pattern="01[0-9]{9}" title="اكتب رقم موبايل مصري يبدأ بـ 01 ويتكون من 11 رقمًا"></label>
-    <label>التاريخ<input name="date" type="date" required></label>
-    <label>الوقت<input name="time" type="time" required></label>
-    <label>نوع الحجز<select name="type" required><option value="" disabled selected>اختر نوع الحجز</option>
-      <option value="طاولة لفردين" data-default-guests="2">طاولة لفردين</option>
-      <option value="طاولة ل 4 أشخاص" data-default-guests="4">طاولة ل 4 أشخاص</option>
-      <option value="طاولة عائلية (6 أشخاص أو أكثر)" data-default-guests="6">طاولة عائلية (6 أشخاص أو أكثر)</option>
-      <option value="ركن الكتب">ركن الكتب</option>
-      <option value="حفلة / عيد ميلاد">حفلة / عيد ميلاد</option>
-      <option value="اجتماع">اجتماع</option></select></label>
-    <label>عدد الأشخاص<input name="guests" type="number" min="1" max="50" value="2" required></label>
-    <label class="full-field">ملاحظات (اختياري)<textarea name="notes" rows="3" placeholder="أي تفاصيل تحب تقولها لنا؟"></textarea></label>
-    <button class="booking-submit" type="submit">جهّز رسالة واتساب <span>←</span></button>
-    <p class="form-note">إرسال الرسالة لا يُعد تأكيدًا للحجز؛ سيتم التنسيق مع المكان عبر واتساب.</p>
-  </form>
-</section>
-</div>
-
-<footer class="footer"><div class="footer-orbit" aria-hidden="true"></div><img class="dose-logo dose-logo-footer" src="/assets/images/coffee-dose-logo-transparent.png" alt="Coffee Dose" width="320" height="230"><p>جرعة قهوة… لكل لحظة · Your Coffee, Your Dose</p><p><a href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener" style="color:#f0cd93;text-decoration:none">سوهاج، خلف مدرسة الباحثة البادية ↗</a> · <a href="tel:01041614422" style="color:#f0cd93;text-decoration:none">01041614422</a></p><div class="footer-rule"></div><p class="developer-credit"><span>تم التطوير بواسطة</span> <strong>Ahmed Alandleb</strong><span aria-hidden="true"> · </span><a href="tel:01024999470" aria-label="اتصل بالمطور على 01024999470">01024999470</a></p></footer>
-<button class="topbtn" id="top" aria-label="للأعلى">↑</button>
-
-<div class="modal" id="modal"><div class="sheet" id="sheet"><div class="handle"></div>
-  <div class="top"><div><h3 id="mn"></h3><div class="sheet-en" id="me"></div></div><button class="close" id="close" aria-label="إغلاق">×</button></div>
-  <div class="bigprice" id="mp"></div><div class="sub" id="ms"></div>
-  <div class="modal-block" id="mprices"><h4>الأحجام والأسعار</h4><div class="pills" id="mpl"></div></div>
-  <div class="modal-block" id="mdetails"><h4>الاختيارات والتفاصيل</h4><div class="pills" id="mdl"></div></div>
-</div></div>
-
-
-
-
-
-
-
-
-
-<script>
-  // Start from the homepage without repeated delayed scroll jumps.
-  (() => {
-    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    try {
-      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
-    } catch (_) {}
-    const goHome = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-    window.addEventListener('pageshow', () => requestAnimationFrame(goHome), { once: true });
+  /* Runs before first paint: start at the top. */
+  (function () {
+    try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+    try { if (location.hash) history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    document.documentElement.dataset.theme = 'light'; /* daylight only */
   })();
 </script>
-<script type="module" src="./src/main.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,700&family=Aref+Ruqaa:wght@700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/caravan.webp">
+<link rel="stylesheet" href="css/site.css?v=6">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="weave" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#C9A46E"/>
+      <path d="M0 4.5H9M4.5 0V9" stroke="#8A5C34" stroke-width="1.4" opacity=".65"/>
+      <path d="M0 0H9" stroke="#E6CFA2" stroke-width=".8" opacity=".7"/>
+    </pattern>
+    <radialGradient id="domeShade" cx="35%" cy="25%" r="80%">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3B2618" stop-opacity=".35"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<!-- ============ INTRO ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__panel">
+    <div class="intro__top mono"><span>COFFEE DOSE — SOHAG</span><span id="introState">بنحضّر جرعتك…</span></div>
+    <div class="intro__name">
+      <span class="intro__word intro__word--ghost">جرعة قهوة</span>
+      <span class="intro__word intro__word--fill" id="introFill">جرعة قهوة</span>
+    </div>
+    <div class="intro__road">
+      <div class="intro__line"><i id="introLine"></i></div>
+      <img class="intro__car" id="introCar" src="assets/img/caravan.webp" alt="" width="421" height="318">
+    </div>
+    <div class="intro__count"><span id="introCount">000</span><small>%</small></div>
+    <svg class="intro__drip" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1400 40 1395 92 1370 92S1340 40 1300 40 1250 60 1220 60 1195 40 1150 40 1110 110 1080 110 1050 40 1000 40 960 70 930 70 900 40 860 40 820 88 790 88 760 40 720 40 680 58 650 58 620 40 580 40 545 104 515 104 485 40 440 40 400 66 372 66 345 40 300 40 262 96 235 96 208 40 160 40 125 62 98 62 70 40 0 40Z"/></svg>
+  </div>
+</div>
+
+<!-- ============ 3D CANVAS (between section colours and text) ============ -->
+<canvas class="stage3d" id="stage3d" aria-hidden="true"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="nav glass" id="nav">
+  <a class="nav__brand" href="#hero" aria-label="Coffee Dose — البداية">
+    <img src="assets/img/caravan.webp" alt="" width="421" height="318">
+    <span class="nav__brandtext"><b>Coffee Dose</b><small>جرعة قهوة</small></span>
+  </a>
+  <nav class="nav__links" aria-label="التنقل الرئيسي">
+    <a href="#menu">المنيو</a>
+    <a href="#story">الحكاية</a>
+    <a href="#place">المكان</a>
+    <a href="#moments">المناسبات</a>
+    <a href="#visit">العنوان</a>
+  </nav>
+  <div class="nav__end">
+    <button class="lamp" id="themeBtn" type="button" aria-label="لمبة خوص" tabindex="-1">
+      <svg viewBox="0 0 48 64" aria-hidden="true">
+        <line class="lamp__cord" x1="24" y1="0" x2="24" y2="16"/>
+        <path class="lamp__shade" d="M8 38C8 24 15 16 24 16S40 24 40 38Z"/>
+        <path class="lamp__weave" d="M12 30H36M10 35H38M17 19L14 38M24 16V38M31 19L34 38"/>
+        <ellipse class="lamp__bulb" cx="24" cy="40" rx="6" ry="3.5"/>
+        <path class="lamp__glow" d="M10 40L2 64H46L38 40Z"/>
+      </svg>
+    </button>
+    <a class="nav__cta" href="#booking">احجز</a>
+    <button class="nav__burger" id="burger" type="button" aria-label="فتح القائمة" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="sheetnav" id="sheetnav" aria-hidden="true">
+  <nav aria-label="قائمة الموبايل">
+    <a href="#menu"><small>01</small>المنيو</a>
+    <a href="#story"><small>02</small>الحكاية</a>
+    <a href="#anatomy"><small>03</small>الجرعة</a>
+    <a href="#place"><small>04</small>المكان</a>
+    <a href="#moments"><small>05</small>المناسبات</a>
+    <a href="#booking"><small>06</small>احجز</a>
+    <a href="#visit"><small>07</small>العنوان</a>
+  </nav>
+  <p class="mono">سوهاج · خلف مدرسة الباحثة البادية</p>
+</div>
+
+<!-- side HUD: a little cup that fills as you scroll -->
+<div class="hud" aria-hidden="true">
+  <div class="hud__cup"><i id="hudFill"></i></div>
+  <span class="hud__label mono" id="hudLabel">01</span>
+</div>
+
+<main id="top">
+
+<!-- ============ 01 HERO ============ -->
+<section class="sec tone-caramel hero drip" id="hero" data-lamps="9:70:1 21:24:.8 80:38:.9 92:90:1.1" data-label="البداية">
+  <div class="hero__back" aria-hidden="true"><span data-hero-word>جرعة</span></div>
+  <div class="hero__arch" aria-hidden="true"></div>
+  <div class="hero__slot slot" id="slotHero" data-slot="hero"></div>
+  <div class="in hero__in">
+    <p class="hero__kicker mono" data-hero-in><span>COFFEE · MOOD · MOMENTS</span><span>سوهاج</span></p>
+    <h1 class="hero__title" aria-label="جرعة قهوة">
+      <span class="hero__front" data-hero-word aria-hidden="true">قهوة</span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lede" data-hero-in>مش مجرد قهوة… دي <em>جرعتك</em> من المزاج.<br>من عربية صغيرة في شارع في سوهاج، لكهف دافي بيجمع الكل.</p>
+      <div class="hero__ctas" data-hero-in>
+        <a class="btn btn--ink" href="#menu">شوف المنيو <span aria-hidden="true">←</span></a>
+        <a class="btn btn--ghost" href="#place">خد جولة في المكان</a>
+      </div>
+    </div>
+    <div class="hero__scroll mono" data-hero-in><span>اسحب لتحت</span><i></i></div>
+  </div>
+  <svg class="bean b1" viewBox="0 0 40 52" aria-hidden="true"><ellipse cx="20" cy="26" rx="16" ry="22"/><path d="M20 6C11 18 29 34 20 46"/></svg>
+  <svg class="bean b2" viewBox="0 0 40 52" aria-hidden="true"><ellipse cx="20" cy="26" rx="16" ry="22"/><path d="M20 6C11 18 29 34 20 46"/></svg>
+  <svg class="bean b3" viewBox="0 0 40 52" aria-hidden="true"><ellipse cx="20" cy="26" rx="16" ry="22"/><path d="M20 6C11 18 29 34 20 46"/></svg>
+  <svg class="bean b4" viewBox="0 0 40 52" aria-hidden="true"><ellipse cx="20" cy="26" rx="16" ry="22"/><path d="M20 6C11 18 29 34 20 46"/></svg>
+</section>
+
+<!-- marquee band -->
+<div class="sec tone-espresso band zig" aria-hidden="true" data-label="قهوة · مزاج">
+  <div class="band__track">
+    <span>قهوة</span><i>✦</i><span>Coffee</span><i>✦</i><span>مزاج</span><i>✦</i><span>Mood</span><i>✦</i><span>لمة</span><i>✦</i><span>Moments</span><i>✦</i>
+    <span>قهوة</span><i>✦</i><span>Coffee</span><i>✦</i><span>مزاج</span><i>✦</i><span>Mood</span><i>✦</i><span>لمة</span><i>✦</i><span>Moments</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ 02 STORY ============ -->
+<section class="sec tone-cream story drip" id="story" data-lamps="8:40:.9 93:70:1" data-label="الحكاية">
+  <div class="story__sticky">
+    <div class="in story__in">
+      <p class="label mono">(02) — الحكاية</p>
+      <p class="story__text" id="storyText"><span class="ch" data-ch="0">جرعة قهوة بدأت <b>عربية صغيرة</b> على ناصية في سوهاج.</span> <span class="ch" data-ch="1"><b>ريحة القهوة</b> كانت بتصحّي الشارع كله قبل الشمس.</span> <span class="ch" data-ch="2">وصاحبها عارف كل زبون باسمه وطلبه… لحد ما <b>الناس</b> بقوا صحاب.</span> <span class="ch" data-ch="3">ومن حبهم، العربية كبرت وبقت <b>كهف دافي</b> — <b class="latin">Coffee Dose</b>.</span></p>
+      <div class="road" id="road">
+        <ol class="road__stops">
+          <li data-stop="0"><span>01</span>العربية</li>
+          <li data-stop="1"><span>02</span>الريحة</li>
+          <li data-stop="2"><span>03</span>الناس</li>
+          <li data-stop="3"><span>04</span>الكهف</li>
+        </ol>
+        <div class="road__line"><i id="roadFill"></i></div>
+        <div class="road__car" id="roadCar">
+          <svg class="road__steam" viewBox="0 0 60 50" aria-hidden="true"><path d="M15 48c-6-8 6-12 0-20s6-12 0-20"/><path d="M30 48c-6-8 6-12 0-20s6-12 0-20"/><path d="M45 48c-6-8 6-12 0-20s6-12 0-20"/></svg>
+          <img src="assets/img/caravan.webp" alt="عربية جرعة قهوة" width="421" height="318">
+        </div>
+        <div class="road__cave" id="roadCave" aria-hidden="true">
+          <svg viewBox="0 0 220 160"><path class="cave__rock" d="M4 160C4 70 46 8 110 8S216 70 216 160Z"/><path class="cave__mouth" d="M50 160C50 98 76 58 110 58S170 98 170 160Z"/><circle class="cave__lamp" cx="110" cy="84" r="9"/></svg>
+          <span>Coffee Dose</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 ANATOMY ============ -->
+<section class="sec tone-espresso anatomy zig" id="anatomy" data-label="الجرعة">
+  <div class="anatomy__sticky" id="anatomyStage">
+    <div class="in anatomy__head">
+      <p class="label mono">(03) — تشريح الجرعة</p>
+      <h2 class="h-xl">أربع طبقات… <em class="hand">جرعة واحدة</em></h2>
+    </div>
+    <div class="anatomy__slot slot" id="slotAnatomy" data-slot="anatomy"></div>
+    <svg class="anatomy__wires" id="wires" aria-hidden="true"><path/><path/><path/><path/></svg>
+    <div class="in anatomy__cards">
+      <article class="acard" data-layer="0"><span class="acard__n mono">01</span><h3>الغطا</h3><p>بيحافظ على السخونية لحد آخر رشفة، والريحة توصلك قبل الطعم.</p></article>
+      <article class="acard" data-layer="1"><span class="acard__n mono">02</span><h3>رغوة كريمية</h3><p>طبقة ناعمة على الوش… أول حاجة تحسها.</p></article>
+      <article class="acard" data-layer="2"><span class="acard__n mono">03</span><h3>حليب مبخّر</h3><p>بيدي القوام والدفا، وبيوزن مرارة القهوة.</p></article>
+      <article class="acard" data-layer="3"><span class="acard__n mono">04</span><h3>شوت إسبريسو</h3><p>قلب الجرعة: مركز، غامق، وصاحي.</p></article>
+    </div>
+    <div class="anatomy__count mono" aria-hidden="true"><span class="odo" id="layerOdo" data-digits="2">01</span><small>/ 04</small></div>
+  </div>
+</section>
+
+<!-- ============ 04 MOOD ============ -->
+<section class="sec tone-honey mood drip" id="mood" data-label="المزاج">
+  <div class="in">
+    <div class="mood__head">
+      <p class="label mono">(04) — على مزاجك</p>
+      <h2 class="h-xl">اختار <em class="hand">مزاجك</em>… ونرشحلك</h2>
+    </div>
+    <div class="mood__chips" id="moodChips" role="tablist" aria-label="اختار المزاج"></div>
+    <ol class="mood__list" id="moodList" aria-live="polite"></ol>
+    <p class="mood__note">الترشيحات من المنيو الحالي بالأسعار — الأسعار بالجنيه، وL / M للحجمين.</p>
+  </div>
+</section>
+
+<!-- ============ 05 MENU ============ -->
+<section class="sec tone-cream menu zig" id="menu" data-lamps="6:60:1 94:30:.85" data-label="المنيو">
+  <div class="in menu__head">
+    <p class="label mono">(05) — المنيو كامل</p>
+    <h2 class="menu__title"><span>المنيو</span><em class="latin">the menu</em></h2>
+    <div class="stats">
+      <div class="stat"><span class="odo" id="statItems" data-digits="3">000</span><small>صنف في المنيو</small></div>
+      <div class="stat"><span class="odo" id="statCats" data-digits="2">00</span><small>قسم</small></div>
+      <div class="stat"><span class="odo" id="statFrom" data-digits="2">00</span><small>جنيه أقل سعر</small></div>
+    </div>
+  </div>
+  <div class="menubar glass" id="menubar">
+    <label class="menubar__search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="دوّر على صنف… (ماتشا، لوتس، سحلب)" autocomplete="off"></label>
+    <div class="menubar__cats" id="cats"></div>
+  </div>
+  <div class="in mpager" aria-label="تنقل بين أقسام المنيو">
+    <button class="mpager__btn glass" id="mPrev" type="button" aria-label="القسم اللي قبله"><span aria-hidden="true">→</span><b id="mPrevName"></b></button>
+    <span class="mpager__count mono" id="mCount"></span>
+    <button class="mpager__btn glass" id="mNext" type="button" aria-label="القسم اللي بعده"><b id="mNextName"></b><span aria-hidden="true">←</span></button>
+  </div>
+  <div class="menu__body" id="menuBody"></div>
+  <p class="in menu__empty" id="menuEmpty">مش لاقيين الصنف ده… جرّب كلمة تانية.</p>
+</section>
+
+<!-- ============ 06 PLACE ============ -->
+<section class="sec tone-mocha place drip" id="place" data-label="المكان">
+  <div class="place__sticky">
+    <div class="in place__head">
+      <p class="label mono">(06) — جولة في المكان</p>
+      <h2 class="h-xl">كهف دافي <em class="hand">في قلب سوهاج</em></h2>
+      <p class="place__lede">حيطان محفورة، لمبات خوص، وشبابيك مدورة… اسحب بصباعك أو بالماوس، أو استخدم الأسهم.</p>
+    </div>
+    <div class="place__rail" id="placeRail"></div>
+    <div class="in place__bar">
+      <button class="rail-btn glass" id="placePrev" type="button" aria-label="الصورة اللي قبلها">→</button>
+      <div class="place__prog"><i id="placeProg"></i></div><span class="mono" id="placeCount">01 / 16</span>
+      <button class="rail-btn glass" id="placeNext" type="button" aria-label="الصورة اللي بعدها">←</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 MOMENTS ============ -->
+<section class="sec moments drip" id="moments" data-label="المناسبات" data-tone="0">
+  <div class="moments__sticky">
+    <div class="in moments__in">
+      <div class="moments__copy">
+        <p class="label mono">(07) — لكل لحظة جرعة</p>
+        <div class="moments__words" id="momentWords">
+          <h2 class="moment is-on"><span>أول قهوة</span><small>قهوتك ومشروباتك السخنة والساقعة، على مزاجك.</small></h2>
+          <h2 class="moment"><span>لمة صحاب</span><small>قعدة حلوة لعدد كبير؟ قولنا العدد والميعاد ونرتبلك.</small></h2>
+          <h2 class="moment"><span>عيد ميلاد</span><small>خطط لعيد ميلادك هنا، ونسّق معانا التفاصيل قبلها.</small></h2>
+          <h2 class="moment"><span>اجتماع</span><small>اسألنا عن أنسب ركن وترتيب لاجتماعك.</small></h2>
+        </div>
+        <a class="btn btn--light" id="momentCta" href="https://wa.me/201041614422" target="_blank" rel="noopener">اسألنا على واتساب <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="moments__frame" id="momentFrame">
+        <img src="assets/photos/44b863a1bf54.webp" alt="مشروب جرعة قهوة" class="is-on">
+        <img src="assets/photos/a053e87bf474.webp" alt="القعدة الداخلية" loading="lazy">
+        <img src="assets/photos/3ba8eab9db4a.webp" alt="ركن Your Coffee Your Dose" loading="lazy">
+        <img src="assets/photos/2df97c2b5590.webp" alt="ركن هادي للاجتماعات" loading="lazy">
+        <span class="moments__idx mono"><span class="odo" id="momentOdo" data-digits="2">01</span> / 04</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 BOOKING ============ -->
+<section class="sec tone-latte booking zig" id="booking" data-lamps="90:50:1 7:90:.9" data-label="احجز">
+  <div class="in booking__in">
+    <div class="booking__head">
+      <p class="label mono">(08) — احجز قعدتك</p>
+      <h2 class="h-xl">جهّز طلبك… <em class="hand">ويطلع إيصال</em></h2>
+      <p>اختار وكمّل البيانات، وهيتفتح واتساب برسالة جاهزة تبعتها لنا. الرسالة مش تأكيد للحجز؛ بنأكد معاك على واتساب.</p>
+    </div>
+    <form class="bform" id="bookingForm" novalidate>
+      <fieldset class="bform__types">
+        <legend>نوع الحجز</legend>
+        <div class="chips" id="typeChips"></div>
+      </fieldset>
+      <div class="bform__row">
+        <div class="field field--guests">
+          <span class="field__label">عدد الأشخاص</span>
+          <div class="stepper"><button type="button" data-step="-1" aria-label="أقل">−</button><output id="guestsOut">2</output><button type="button" data-step="1" aria-label="أكتر">+</button></div>
+        </div>
+        <label class="field"><span class="field__label">التاريخ</span><input name="date" type="date" required></label>
+        <label class="field"><span class="field__label">الوقت</span><input name="time" type="time" required></label>
+      </div>
+      <div class="bform__row">
+        <label class="field"><span class="field__label">الاسم</span><input name="name" autocomplete="name" placeholder="اسمك" required></label>
+        <label class="field"><span class="field__label">رقم الموبايل</span><input name="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required pattern="01[0-9]{9}" dir="ltr"></label>
+      </div>
+      <label class="field field--full"><span class="field__label">ملاحظات (اختياري)</span><textarea name="notes" rows="2" placeholder="أي تفاصيل تحب تقولها لنا؟"></textarea></label>
+      <p class="bform__err" id="formErr" role="alert"></p>
+    </form>
+    <aside class="receipt" aria-label="معاينة رسالة الحجز">
+      <div class="receipt__paper">
+        <header><img src="assets/img/caravan.webp" alt="" width="421" height="318"><b>Coffee Dose</b><small class="mono">طلب حجز · سوهاج</small></header>
+        <dl class="receipt__lines" id="receiptLines"></dl>
+        <div class="receipt__barcode" aria-hidden="true"></div>
+        <button class="btn btn--ink receipt__send" type="submit" form="bookingForm">ابعت على واتساب <span aria-hidden="true">←</span></button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 09 REVIEWS ============ -->
+<section class="sec tone-caramel reviews drip" id="reviews" data-label="رأيك">
+  <div class="in">
+    <p class="label mono">(09) — رأيك يهمنا</p>
+    <h2 class="h-xl">جرّبت الجرعة؟ <em class="hand">قولنا</em></h2>
+    <div class="notes">
+      <a class="note note--1" href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener"><span class="note__tape"></span><b>قيّمنا على الخريطة</b><p>قول إيه أكتر حاجة عجبتك، وساعد غيرك يختار.</p><span class="note__go">افتح المكان ↗</span></a>
+      <a class="note note--2" href="https://wa.me/201041614422?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%84%D9%80%20Coffee%20Dose" target="_blank" rel="noopener"><span class="note__tape"></span><b>عندك اقتراح؟</b><p>مشروب نفسك تشوفه في المنيو أو فكرة تحب نقربها.</p><span class="note__go">ابعتهولنا ↗</span></a>
+      <a class="note note--3" href="https://wa.me/201041614422?text=%D8%A8%D8%AD%D8%A8%20%D8%A3%D8%B4%D8%A7%D8%B1%D9%83%20%D8%B5%D9%88%D8%B1%D8%AA%D9%8A%20%D9%85%D8%B9%D8%A7%D9%83%D9%85" target="_blank" rel="noopener"><span class="note__tape"></span><b>شارك لحظتك</b><p>صوّرت مشروبك أو قعدتك؟ ابعتلنا الصور.</p><span class="note__go">تواصل معانا ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 VISIT + FOOTER ============ -->
+<section class="sec tone-cinnamon visit" id="visit" data-lamps="50:40:1.1 12:80:.9 88:70:.9" data-label="العنوان">
+  <div class="in visit__in">
+    <div class="visit__head">
+      <p class="label mono">(10) — تعالى زورنا</p>
+      <h2 class="h-xl">مستنيينك… <em class="hand">والقهوة سخنة</em></h2>
+    </div>
+    <div class="visit__cards">
+      <a class="vcard" href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener"><span class="vcard__k mono">العنوان</span><b>سوهاج، خلف مدرسة الباحثة البادية</b><small>أمام عم سمير بتاع الفطير</small><span class="vcard__go">افتح الخريطة ↗</span></a>
+      <a class="vcard" href="tel:01041614422"><span class="vcard__k mono">اتصل</span><b dir="ltr">010 4161 4422</b><small>للاستفسار والحجز</small><span class="vcard__go">اتصل دلوقتي ↗</span></a>
+      <a class="vcard" href="https://wa.me/201041614422" target="_blank" rel="noopener"><span class="vcard__k mono">واتساب</span><b>كلمنا على واتساب</b><small>الحجز والمناسبات</small><span class="vcard__go">ابدأ المحادثة ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="sec tone-espresso footer" id="footer" data-label="Coffee Dose">
+  <div class="footer__mark" aria-hidden="true">
+    <img class="footer__car" id="footCar" src="assets/img/caravan.webp" alt="" width="421" height="318">
+    <img class="footer__word" src="assets/img/wordmark.webp" alt="" width="528" height="394">
+  </div>
+  <div class="in footer__in">
+    <p class="footer__line">جرعة قهوة… لكل لحظة · <span class="latin">Your Coffee, Your Dose</span></p>
+    <nav class="footer__links"><a href="#menu">المنيو</a><a href="#booking">احجز</a><a href="https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6" target="_blank" rel="noopener">الخريطة ↗</a><a href="tel:01041614422" dir="ltr">01041614422</a></nav>
+    <p class="footer__credit">تم التطوير بواسطة <strong>Ahmed Alandleb</strong> · <a href="tel:01024999470" dir="ltr">01024999470</a></p>
+  </div>
+</footer>
+</main>
+
+<!-- floating pill -->
+<div class="dock glass" id="dock">
+  <a href="#menu">المنيو</a>
+  <a class="dock__main" href="#booking">احجز قعدة <span aria-hidden="true">←</span></a>
+</div>
+
+<!-- item sheet -->
+<div class="isheet" id="isheet" aria-hidden="true">
+  <div class="isheet__card" role="dialog" aria-modal="true" aria-labelledby="isName">
+    <span class="isheet__handle"></span>
+    <button class="isheet__close" id="isClose" type="button" aria-label="إغلاق">×</button>
+    <p class="mono isheet__cat" id="isCat"></p>
+    <h3 id="isName"></h3>
+    <p class="latin isheet__en" id="isEn"></p>
+    <div class="isheet__prices" id="isPrices"></div>
+    <div class="isheet__opts" id="isOpts"></div>
+    <a class="btn btn--ink" id="isAsk" href="#" target="_blank" rel="noopener">اسأل عنه على واتساب ↗</a>
+  </div>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js?v=6"></script>
 </body>
 </html>

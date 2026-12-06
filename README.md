@@ -1,67 +1,7 @@
-# Coffee Dose Premium — Front-End Project
+# Coffee Dose — جرعة قهوة · سوهاج
 
-مشروع Front-End منظم بدل ملف HTML واحد، باستخدام Vite وJavaScript modules وCSS منفصلين، مع الحفاظ على بيانات المنيو والصور الأصلية.
+Static single-page site (Arabic, RTL): 3D cup (three.js), story, menu pager, place gallery, booking via WhatsApp.
 
-## التشغيل المحلي
-
-```bash
-npm install
-npm run dev
-```
-
-ثم افتح الرابط المحلي الذي يعرضه Vite.
-
-## إنشاء نسخة النشر
-
-```bash
-npm run build
-npm run preview
-```
-
-المخرجات الجاهزة للنشر توجد داخل `dist/`.
-
-## تنظيم المشروع
-
-- `index.html`: هيكل الصفحة فقط.
-- `src/styles.css`: كل التنسيقات والحركات والاستجابة للموبايل.
-- `src/data/menu-data.js`: بيانات الأصناف والأسعار والصور.
-- `src/js/menu.js`: عرض المنيو والبحث وتفاصيل الصنف والحجز عبر واتساب.
-- `src/js/tour.js`: معرض المكان والتنقل بين الصور.
-- `src/js/navigation.js`: ترتيب الأقسام حسب البار الرئيسي، ضبط إزاحة التمرير، والانتقال الدقيق للأقسام.
-- `src/js/site-effects.js`: مؤشر تقدم التمرير، reveal effects، وحركات الواجهة.
-- `public/assets/images/`: الصور الأصلية، بالإضافة إلى خامة الحائط المأخوذة من الصور المرجعية للخلفية.
-
-## ملاحظات
-
-- أضيفت خيارات نوع الحجز: طاولة لفردين، طاولة لعدد 4 أشخاص، طاولة عائلية، ركن الكتب، حفلة/عيد ميلاد، اجتماع.
-- شريط تقدم الصفحة العام منفصل عن مؤشر التقدم المحلي لقسم المنيو.
-- سحب تفاصيل الصنف لأسفل على الموبايل يغلق نافذة التفاصيل عندما تكون عند أعلى موضع للتمرير.
-- اختيار طاولة لفردين أو 4 أشخاص أو طاولة عائلية يضبط عدد الضيوف المقترح تلقائيًا.
-- إعدادات Vite تستخدم `base: './'` لتسهيل النشر على مسارات فرعية مثل GitHub Pages.
-
-## إصلاحات التنقل والخلفية
-
-- يبدأ الموقع من واجهة البداية حتى لو كان المتصفح يستعيد رابط قسم قديم أو موضع تمرير سابق.
-- زر «شوف المنيو» يفتح بداية قسم المنيو لا شريط التصنيفات الداخلي.
-- أقسام الصفحة يعاد ترتيبها برمجيًا حسب ترتيب روابط البار الرئيسي، مع إبقاء البار الرئيسي ثابتًا أثناء التمرير.
-- زر «جولة في المكان» ينقل مباشرة إلى مسرح الصور، مع الاحتفاظ بالرابط `#gallery` لتحديد القسم الحالي.
-- رابط العنوان ورابط الوصول للتقييم يستخدمان رابط Google Maps الذي حدده صاحب المشروع: https://maps.app.goo.gl/LKWUQYcY7sU8rfSv6
-- حُذف قسم «اختياراتنا» من البار والصفحة، وعولجت حركة كروت المنيو لتفادي الاهتزاز وتأخير الـ hover.
-- تخطيط «رأيك يهمنا» يستجيب للموبايل والتابلت ويمنع البطاقات والروابط من الخروج عن حدود الشاشة.
-- خلفية الموقع تستخدم خامة حائط واضحة مشتقة من صور المرجع، ببلاطة نسيجية متكررة عند مقياس ثابت حتى لا تُمدد عبر طول الصفحة وتفقد تفاصيلها، مع طبقات شفافة للحفاظ على تباين النصوص.
-
-
-## Logo and wall texture refresh
-
-- Added `coffee-dose-logo-transparent.png`, cropped from the supplied Coffee Dose logo sheet, for the intro loader, hero, and footer.
-- Added `coffee-wall-texture-1.webp` and `coffee-wall-texture-2.webp`, WebP quality 95 from the two provided plaster reference images.
-- Responsive overrides adjust the hero, reviews, booking form, contact cards, and footer for laptop, tablet, and mobile.
-
-
-## Contrast and unified layout pass
-
-- Unified the site backdrop around one high-resolution plaster texture and a single shared tint, preventing narrow texture bands and abrupt section boundaries.
-- Full-width sections now share the same horizontal content grid and responsive vertical rhythm.
-- Review cards use dark brown text on a warm ivory surface; section headings use readable cream/gold on the dark textured backdrop.
-- Contact, offers, services, gallery, booking, and reviews have tablet/laptop/mobile breakpoints to prevent clipped cards and cramped columns.
-- Product cards keep their position stable on hover; transitions emphasize restrained shadows and borders instead of jumpy transforms.
+- `index.html`, `css/`, `js/`, `assets/`, `vendor/` — the site, no framework.
+- `npm run build` copies it to `dist/` for Vercel.
+- Local preview: `npm run dev`.
